@@ -7,5 +7,16 @@
   "freeze_announced_at": "2026-11-26T13:21:22.852979+03:00",
   "freeze_24h_met": false,
   "render_auto_deploy": false,
-  "delivery_backup": "assets/demo-backup.webm"
+  "delivery_backup": "assets/demo-backup.webm",
+  "repeat_demo_freeze": {
+    "announcement_url": "https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/pull/22#issuecomment-7293869942",
+    "announced_at": "2026-12-01T01:27:23+03:00",
+    "earliest_demo_at": "2026-12-02T01:27:23+03:00",
+    "scheduled_demo_at": null,
+    "freeze_24h_met": null,
+    "runtime_revision": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+    "render_auto_deploy_enabled_at_start": false,
+    "public_health_http_status": 200,
+    "render_deployment_url": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/deploys/dep-dc3aoje7bikc73cldjg0"
+  }
 }
